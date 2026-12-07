@@ -17,7 +17,7 @@ const builds = [
              "images/Night-elf-child/Nightelf-child-house5.jpg",
           "images/Night-elf-child/Nightelf-child-house6.jpg",
                 "images/Night-elf-child/Nightelf-child-house7.jpg",
-                "images/Night-elf-child/Nightelf-child-house8jpg",
+                "images/Night-elf-child/Nightelf-child-house8.jpg",
                 "images/Night-elf-child/Nightelf-child-house9.jpg",
                 "images/Night-elf-child/Nightelf-child-house10.jpg"
                 
