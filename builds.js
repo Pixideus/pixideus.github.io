@@ -1,5 +1,30 @@
 const builds = [
 
+{
+        section: "My Builds",
+        id: "Nightelfkid",
+        title: "A Night elf chil's house",
+        description: "A nook of nature and child's dreamy room",
+        
+        room: "Exterior+Octogonal Small Room",
+        cover: "images/Nightelf-child/Nightelf-child-house-cover.jpg",
+         blueprint:"/", 
+        images: [
+            "images/Nightelf-child/Nightelf-child-house1.jpg",
+            "images/Nightelf-child/Nightelf-child-house2.jpg",
+         "images/Nightelf-child/Nightelf-child-house3.jpg",
+           "images/Nightelf-child/Nightelf-child-house4.jpg",
+             "images/Nightelf-child/Nightelf-child-house5.jpg",
+          "images/Nightelf-child/Nightelf-child-house6.jpg",
+                "images/Nightelf-child/Nightelf-child-house7.jpg",
+                "images/Nightelf-child/Nightelf-child-house8jpg",
+                "images/Nightelf-child/Nightelf-child-house9.jpg",
+                "images/Nightelf-child/Nightelf-child-house10.jpg",
+                "images/Nightelf-child/Nightelf-child-house11.jpg"
+        ],
+        youtube: ""
+    },
+        
         {
         section: "My Builds",
         id: "Hallowsend",
