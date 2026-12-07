@@ -6,7 +6,7 @@ const builds = [
         title: "A Night elf child's house",
         description: "A nook of nature and child's dreamy room",
         
-        room: "Exterior+Octogonal Small Room",
+        room: "Exterior+Octagonal Small Room",
         cover: "images/Night-elf-child/Nightelf-child-house-cover.jpg",
          blueprint:"/", 
         images: [
