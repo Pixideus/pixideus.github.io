@@ -19,8 +19,8 @@ const builds = [
                 "images/Night-elf-child/Nightelf-child-house7.jpg",
                 "images/Night-elf-child/Nightelf-child-house8jpg",
                 "images/Night-elf-child/Nightelf-child-house9.jpg",
-                "images/Night-elf-child/Nightelf-child-house10.jpg",
-                "images/Night-elf-child/Nightelf-child-house11.jpg"
+                "images/Night-elf-child/Nightelf-child-house10.jpg"
+                
         ],
         youtube: "https://www.youtube.com/watch?v=EvLpznGGxdk"
     },
